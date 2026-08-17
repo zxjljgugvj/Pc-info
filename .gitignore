@@ -1,9 +1,0 @@
-# Separate utility repository; do not include it as a nested Git repository.
-Git-Scripts/
-
-# Build and editor files
-bin/
-obj/
-.vs/
-*.user
-
